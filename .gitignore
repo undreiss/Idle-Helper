@@ -1,0 +1,12 @@
+# Saída do PyInstaller. O .exe vai pra página de releases, não pro repositório:
+# binário de 27 MB versionado incha o histórico pra sempre.
+build/
+dist/
+*.pyc
+__pycache__/
+
+# Ambiente criado pelo INSTALAR.bat
+.venv/
+
+# Desenvolvimento
+DESENVOLVIMENTO.md

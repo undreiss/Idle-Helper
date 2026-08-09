@@ -1,0 +1,9 @@
+# Dependências do Idle Helper Desktop.
+#
+# undetected-chromedriver traz o selenium junto, mas a versão é fixada aqui
+# porque a API de ActionChains/find_element usada em bot.py é a do Selenium 4.
+undetected-chromedriver>=3.5.5
+selenium>=4.15.0
+requests>=2.31.0
+qrcode>=7.4
+setuptools>=68.0.0
